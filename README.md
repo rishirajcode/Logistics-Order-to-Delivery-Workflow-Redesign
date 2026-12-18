@@ -116,4 +116,8 @@ python generate_o2d_dataset.py
 ## Data Disclaimer & Author
 
 * **Disclaimer:** This is a sanitized, simulated portfolio case study modeled on realistic mid-market B2B/B2C Indian parcel logistics workflows. All timestamps, hub names, and financial projections are synthetic for demonstration purposes.
+<<<<<<< HEAD
 * **Author:** Rishi Raj — Business Analyst (Enterprise Applications, SQL, Power BI, Agile/JIRA)
+=======
+* **Author:** Rishi Raj — Business Analyst (Enterprise Applications, SQL, Power BI, Agile/JIRA)
+>>>>>>> c48897fe2e225e30f0fa52e5955aef43403b75b4
